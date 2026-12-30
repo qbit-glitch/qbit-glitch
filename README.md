@@ -60,6 +60,7 @@ ccr install-global
 | Project | Language | Description |
 |---------|----------|-------------|
 | **[ccr](https://github.com/qbit-glitch/ccr)** | Python | Persistent memory MCP server for AI agents |
+| **[video-lens](https://github.com/qbit-glitch/video-lens)** | Python | MCP server that lets Claude understand any video: frames, transcript, search |
 | **[ruflo](https://github.com/qbit-glitch/ruflo)** *(fork)* | Python | Agent orchestration platform for Claude |
 
 ### Systems & Rust
